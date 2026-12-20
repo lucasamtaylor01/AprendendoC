@@ -1,0 +1,36 @@
+#include <stdio.h>
+
+int main(){
+  //Declara a matriz
+  int n = 4;
+  int matriz[n][n];
+  
+  // Preenche a matriz
+  for(int i = 0; i<n; i++){
+    for(int j=0; j < n; j++){
+      int valor;
+      printf("Insira o elemento (%d, %d): ", i, j);
+      scanf("%d", &valor);
+      matriz[i][j] = valor;
+    }
+  }
+
+  int max = matriz[0][0];
+  int localizacao_i = 0;
+  int localizacao_j = 0;
+  // Identifica o menor elemento
+  for(int i = 0; i<n; i++){
+    for(int j=0; j < n; j++){
+      if(matriz[i][j] > max){
+        max = matriz[i][j];
+        localizacao_i = i;
+        localizacao_j = j;
+      }
+    }
+  }
+
+  printf("O valor máximo: %d\n", max);
+  printf("Localização: (%d, %d)\n", localizacao_i, localizacao_j);
+
+  return 0;
+}
