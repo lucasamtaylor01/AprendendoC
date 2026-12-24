@@ -44,6 +44,7 @@ int main(void)
       printf("%d ", soma_colunas[i]);
     }
   }
-
+  
+  printf("\n");
   return 0;
 }
