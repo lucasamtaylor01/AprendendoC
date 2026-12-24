@@ -2,7 +2,7 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     int numero;
     int divisor = 1;
     int soma = 0;

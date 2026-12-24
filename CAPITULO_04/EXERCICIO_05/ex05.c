@@ -3,7 +3,7 @@
 #include <math.h>
 #include <stdio.h>
 
-int main() {
+int main(void) {
     double numero;
     printf("Insira um número: ");
     scanf("%lf", &numero);

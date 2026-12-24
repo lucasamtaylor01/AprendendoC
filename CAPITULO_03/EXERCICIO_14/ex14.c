@@ -3,7 +3,7 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     char caracter;
     printf("Insira o caractere: ");
     caracter = getchar();

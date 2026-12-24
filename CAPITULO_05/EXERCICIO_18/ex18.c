@@ -3,7 +3,7 @@
 #include <math.h>
 #include <stdio.h>
 
-int main() {
+int main(void) {
     int numero, divisores;
 
     printf("Insira um número: ");

@@ -2,7 +2,7 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     int vec[8], i, pos_x, pos_y, soma;
 
     soma = 0;

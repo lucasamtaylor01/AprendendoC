@@ -2,7 +2,7 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     int contador, n, numero, maior, contador_maior;
     printf("Insira a quantidade de números para ser analisada: ");
     scanf("%d", &n);

@@ -2,7 +2,7 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     int i, contador, contador_linhas, linhas;
 
     printf("Insira o número de linhas ");

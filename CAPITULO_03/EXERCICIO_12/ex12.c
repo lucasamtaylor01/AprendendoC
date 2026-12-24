@@ -1,9 +1,14 @@
 // Calcula o volume de um cilindro.
 
 #include <math.h>
+
+// M_PI não faz parte do padrão C99.
+#ifndef M_PI
+#define M_PI 3.14159265358979323846
+#endif
 #include <stdio.h>
 
-int main() {
+int main(void) {
     double raio, raio2, altura, volume;
 
     printf("VOLUME DO CILINDRO\n");

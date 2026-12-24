@@ -2,7 +2,7 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     int contador = 2;
     int numero, c;
     int a = 0;

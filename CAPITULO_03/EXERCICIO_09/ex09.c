@@ -3,7 +3,12 @@
 #include <stdio.h>
 #include <math.h>
 
-int main() {
+// M_PI não faz parte do padrão C99.
+#ifndef M_PI
+#define M_PI 3.14159265358979323846
+#endif
+
+int main(void) {
     float graus, radianos;
     printf("Insira o valor em graus: ");
     scanf("%f", &graus);

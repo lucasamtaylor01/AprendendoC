@@ -4,7 +4,8 @@
 # Permite entrar nos diretórios
 !*/
 
-# Permite apenas arquivos .c e o README.md
+# Permite apenas arquivos .c, o README.md e o PADRAO.md
 !*.c
 !README.md
+!PADRAO.md
 !.gitignore

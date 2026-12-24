@@ -2,7 +2,7 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     double salario, prestacao;
 
     printf("Insira o valor do salário: ");

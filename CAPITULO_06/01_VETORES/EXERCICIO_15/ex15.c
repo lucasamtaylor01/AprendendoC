@@ -1,7 +1,7 @@
 #include <stdio.h>
 
-int main() {
-    int tam_vetor = 5;
+int main(void) {
+    constexpr int tam_vetor = 5;
     double vetor[tam_vetor];
     double vetor_ordenado[tam_vetor];
     float maximo;

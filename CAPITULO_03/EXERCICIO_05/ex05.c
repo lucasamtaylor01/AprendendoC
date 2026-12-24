@@ -2,7 +2,7 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     int idade;
     int ano, mes, dia;
     // Data de referência fixa (16/12/2025).

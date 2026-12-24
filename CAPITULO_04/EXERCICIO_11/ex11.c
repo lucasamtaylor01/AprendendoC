@@ -2,7 +2,7 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     int mes;
     printf("Insira o valor do mês: ");
     scanf("%d", &mes);

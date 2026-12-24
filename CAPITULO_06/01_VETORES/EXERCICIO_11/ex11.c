@@ -1,8 +1,8 @@
 #include <stdio.h>
 
-int main(){
+int main(void){
   
-  int n_elementos = 10; // Mantive 10, pq 20 é a mesma lógica, mas é muito
+  constexpr int n_elementos = 10; // Mantive 10, pq 20 é a mesma lógica, mas é muito
   float a, b;
   float vec_base[n_elementos], vec_quadrado[n_elementos];
 

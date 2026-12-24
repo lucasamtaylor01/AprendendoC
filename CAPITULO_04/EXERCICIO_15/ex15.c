@@ -3,7 +3,7 @@
 #include <math.h>
 #include <stdio.h>
 
-int main() {
+int main(void) {
     double a, b, c;
     printf("Vamos calcular as raízes da equação de segundo grau: ax^2 + bx + c "
            "=0.\n");

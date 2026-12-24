@@ -2,13 +2,13 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     unsigned char primeiro_numero, segundo_numero, deslocamento_esquerda, deslocamento_direita;
 
     printf("Insira o primeiro número: ");
-    scanf("%hhd", &primeiro_numero);
+    scanf("%hhu", &primeiro_numero);
     printf("Insira o segundo número: ");
-    scanf("%hhd", &segundo_numero);
+    scanf("%hhu", &segundo_numero);
 
     // << desloca à esquerda (multiplica por 2^n); >> desloca à direita (divide por 2^n).
     deslocamento_direita = primeiro_numero << segundo_numero;

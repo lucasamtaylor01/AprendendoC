@@ -2,7 +2,7 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     int numero;
     printf("Selecione um número: ");
     scanf("%d", &numero);

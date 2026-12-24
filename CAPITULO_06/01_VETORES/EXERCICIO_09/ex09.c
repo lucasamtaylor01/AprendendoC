@@ -2,8 +2,8 @@
 
 #include <stdio.h>
 
-int main() {
-    int tam_vec = 10;
+int main(void) {
+    constexpr int tam_vec = 10;
     int vec_a[tam_vec], vec_b[tam_vec], vec_c[tam_vec];
     int i;
 

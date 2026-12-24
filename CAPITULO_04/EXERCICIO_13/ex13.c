@@ -2,7 +2,7 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     int opcao;
     double primeiro_numero, segundo_numero;
 

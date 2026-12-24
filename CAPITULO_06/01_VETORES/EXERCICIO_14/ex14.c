@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <math.h>
 
-int main() {
+int main(void) {
     int qtd_numeros;
     double soma = 0.0;
     double media;

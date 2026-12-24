@@ -2,10 +2,10 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     unsigned char numero, complemento;
     printf("Insira o número inteiro: ");
-    scanf("%hhd", &numero);
+    scanf("%hhu", &numero);
 
     // ~ inverte todos os bits (0 vira 1 e 1 vira 0).
     complemento = ~numero;

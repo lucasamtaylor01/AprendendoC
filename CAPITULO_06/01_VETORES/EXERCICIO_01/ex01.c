@@ -2,7 +2,7 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     int vec[6], i, numero;
 
     for (i = 0; i < 6; i++) {

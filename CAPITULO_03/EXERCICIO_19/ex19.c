@@ -2,13 +2,13 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     unsigned char primeiro_numero, segundo_numero, operacao;
 
     printf("Insira o primeiro número: ");
-    scanf("%hhd", &primeiro_numero);
+    scanf("%hhu", &primeiro_numero);
     printf("Insira o segundo número: ");
-    scanf("%hhd", &segundo_numero);
+    scanf("%hhu", &segundo_numero);
 
     printf("\nOPERAÇÃO OU EXCLUSIVO\n");
     // XOR: bit 1 quando os bits são diferentes.

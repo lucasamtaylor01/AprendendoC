@@ -2,7 +2,7 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     int idade;
     printf("Insira o valor da idade do aluno: ");
     scanf("%d", &idade);

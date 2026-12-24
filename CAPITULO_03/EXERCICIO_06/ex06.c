@@ -2,7 +2,7 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     float kmh, ms;
     printf("Insira a medida em km/h: ");
     scanf("%f", &kmh);

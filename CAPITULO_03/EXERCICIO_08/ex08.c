@@ -2,7 +2,7 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     float celsius, fahrenheit;
     printf("Insira o valor da temperatura em celsius: ");
     scanf("%f", &celsius);

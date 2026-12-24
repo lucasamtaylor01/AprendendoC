@@ -3,7 +3,7 @@
 #include <stdint.h>
 #include <stdio.h>
 
-int main() {
+int main(void) {
     int tam_vec = 0;
     int i;
 

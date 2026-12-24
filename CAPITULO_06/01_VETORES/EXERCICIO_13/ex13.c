@@ -1,8 +1,8 @@
 #include <stdio.h>
 
-int main() {
+int main(void) {
 
-    int tam_vetor = 10;
+    constexpr int tam_vetor = 10;
     int vetor[tam_vetor];
 
     // Preenchendo o vetor com 0;

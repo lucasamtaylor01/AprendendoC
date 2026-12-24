@@ -2,7 +2,7 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     double x, y, z;
     int opcao;
     double geometrica, ponderada, harmonica, aritmetica;

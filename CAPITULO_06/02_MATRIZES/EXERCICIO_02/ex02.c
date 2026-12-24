@@ -1,7 +1,7 @@
 #include <stdio.h>
 
-int main() {
-    int n = 4;
+int main(void) {
+    constexpr int n = 4;
     int matriz[n][n];
 
     // Preenchendo a matriz

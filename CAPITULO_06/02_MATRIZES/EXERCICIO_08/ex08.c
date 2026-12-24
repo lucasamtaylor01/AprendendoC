@@ -1,8 +1,8 @@
 #include <stdio.h>
 
-int main()
+int main(void)
 {
-  int tam = 5;
+  constexpr int tam = 5;
   int matrix[tam][tam];
 
   // Preenchendo a matriz

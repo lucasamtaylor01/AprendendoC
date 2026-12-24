@@ -1,7 +1,7 @@
 // Lê três números reais e mostra a média aritmética.
 
 #include <stdio.h>
-int main() {
+int main(void) {
     float x, y, z, media;
 
     printf("Insira o primeiro número real: ");

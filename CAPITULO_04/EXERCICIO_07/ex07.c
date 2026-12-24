@@ -2,7 +2,7 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     int numero_do_estado;
     double valor, novo_valor;
 

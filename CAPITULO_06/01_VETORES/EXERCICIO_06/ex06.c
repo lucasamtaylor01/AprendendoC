@@ -2,7 +2,7 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     int vec[10], i;
 
     for (i = 0; i < 10; i++) {

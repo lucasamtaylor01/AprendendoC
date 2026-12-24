@@ -2,7 +2,7 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     int dia_da_semana;
     printf("Insira o número de 1-7: ");
     scanf("%d", &dia_da_semana);

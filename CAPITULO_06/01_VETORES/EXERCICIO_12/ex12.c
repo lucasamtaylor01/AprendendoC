@@ -1,9 +1,9 @@
 #include <stdio.h>
 
-int main() {
+int main(void) {
   
   
-  int tam_vetor = 10;
+  constexpr int tam_vetor = 10;
   int vetor_base[tam_vetor];
   int a;
 

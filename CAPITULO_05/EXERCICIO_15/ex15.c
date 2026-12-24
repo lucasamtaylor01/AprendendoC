@@ -2,7 +2,7 @@
 
 #include <stdio.h>
 
-int main() {
+int main(void) {
     int numero;
     int menor, maior;
     printf("Insira um número: ");
