@@ -7,7 +7,7 @@ Todos os programas deste repositório seguem o padrão **C23** (ISO/IEC 9899:202
 Compile com o `gcc` e execute o binário gerado:
 
 ```sh
-gcc -std=c23 -pedantic -Wall -Wextra ex01.c -o ex01 -lm
+gcc -std=c23 -pedantic -Wall -Wextra ex01.c -o teste -lm
 ./ex01
 ```
 
