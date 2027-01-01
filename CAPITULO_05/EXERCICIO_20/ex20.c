@@ -1,6 +1,5 @@
 // Aproxima o número e pela série 1 + 1/1! + 1/2! + ... + 1/n!.
 
-#include <math.h>
 #include <stdio.h>
 
 int main(void) {

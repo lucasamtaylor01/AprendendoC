@@ -1,7 +1,6 @@
 // Lê um número e mostra sua quinta parte.
 
 #include <stdio.h>
-#include <stdlib.h>
 
 int main(void) {
     int x;

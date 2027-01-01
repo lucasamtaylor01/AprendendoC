@@ -1,6 +1,5 @@
 // Calcula o número harmônico H(n) = 1 + 1/2 + ... + 1/n.
 
-#include <math.h>
 #include <stdio.h>
 
 int main(void) {
@@ -23,4 +22,6 @@ int main(void) {
 
         printf("Harmônico: %.3lf\n", harmonico);
     }
+
+    return 0;
 }

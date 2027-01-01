@@ -1,6 +1,5 @@
 // Lê um vetor de tamanho escolhido e gera outro com os quadrados dos valores.
 
-#include <stdint.h>
 #include <stdio.h>
 
 int main(void) {

@@ -1,6 +1,5 @@
 // Verifica se um número é primo.
 
-#include <math.h>
 #include <stdio.h>
 
 int main(void) {
