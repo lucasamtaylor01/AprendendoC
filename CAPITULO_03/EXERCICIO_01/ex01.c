@@ -1,7 +1,6 @@
 // Lê um número e mostra seu sucessor e antecessor.
 
 #include <stdio.h>
-#include <stdlib.h>
 
 int main(void) {
     int x, sucessor, antecessor;

@@ -24,4 +24,6 @@ int main(void) {
 
     printf("Foram inseridos %d números negativos.\n", contador);
     printf("A soma de todos os positivos é: %d.\n", soma);
+
+    return 0;
 }

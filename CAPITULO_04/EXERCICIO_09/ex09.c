@@ -38,4 +38,6 @@ int main(void) {
             printf("Classificação I\n");
         }
     }
+
+    return 0;
 }
