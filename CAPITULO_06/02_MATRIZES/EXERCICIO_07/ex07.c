@@ -1,3 +1,5 @@
+// Lê uma matriz 4x4 e soma os elementos da diagonal secundária.
+
 #include <stdio.h>
 
 int main(void) {

@@ -1,3 +1,5 @@
+// Lê uma matriz 4x4 e conta os valores negativos.
+
 #include <stdio.h>
 
 int main(void) {

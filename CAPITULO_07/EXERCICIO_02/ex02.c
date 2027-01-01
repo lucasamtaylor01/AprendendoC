@@ -1,19 +1,19 @@
+// Lê uma string e mostra os quatro primeiros caracteres.
+
 #include <stdio.h>
 
-int main(void)
-{
-  char msg[50];
-  int n_caracteres = 4;
+int main(void) {
+    char msg[50];
+    int n_caracteres = 4;
 
-  printf("Insira uma string: ");
-  fgets(msg, sizeof(msg), stdin);
+    printf("Insira uma string: ");
+    fgets(msg, sizeof(msg), stdin);
 
-  for (int i = 0; i < n_caracteres; i++)
-  {
-    printf("%c", msg[i]);
-  }
+    for (int i = 0; i < n_caracteres; i++) {
+        printf("%c", msg[i]);
+    }
 
-  printf("\n");
+    printf("\n");
 
-  return 0;
+    return 0;
 }

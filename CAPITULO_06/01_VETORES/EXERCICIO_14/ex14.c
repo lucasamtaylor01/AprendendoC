@@ -1,3 +1,5 @@
+// Lê n números em um vetor e mostra o desvio-padrão.
+
 #include <stdio.h>
 #include <math.h>
 

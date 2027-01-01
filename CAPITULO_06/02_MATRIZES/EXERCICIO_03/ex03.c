@@ -1,3 +1,5 @@
+// Gera e mostra a matriz identidade 5x5.
+
 #include <stdio.h>
 
 int main(void) {

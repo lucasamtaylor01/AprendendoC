@@ -1,3 +1,5 @@
+// Lê uma matriz 3x3 e mostra o menor valor.
+
 #include <stdio.h>
 
 int main(void) {
