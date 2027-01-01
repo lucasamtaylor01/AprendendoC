@@ -1,3 +1,5 @@
+// Lê uma matriz 4x4 e conta os valores maiores que 10.
+
 #include <stdio.h>
 
 int main(void) {

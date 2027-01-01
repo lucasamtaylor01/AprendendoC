@@ -1,3 +1,5 @@
+// Lê cinco números em um vetor e mostra-os em ordem crescente.
+
 #include <stdio.h>
 
 int main(void) {
