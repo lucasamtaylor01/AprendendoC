@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int maior, menor, numero, contador;
 
     contador = 1;
@@ -14,15 +15,18 @@ int main(void) {
     maior = numero;
     menor = numero;
 
-    while (contador < 10) {
+    while (contador < 10)
+    {
         printf("Insira um número: ");
         scanf("%d", &numero);
 
-        if (numero < menor) {
+        if (numero < menor)
+        {
             menor = numero;
         }
 
-        if (numero > maior) {
+        if (numero > maior)
+        {
             maior = numero;
         }
         contador++;

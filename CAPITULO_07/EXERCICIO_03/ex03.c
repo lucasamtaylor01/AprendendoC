@@ -2,12 +2,14 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     char msg[50];
     int contador_caracteres = 0;
     printf("Digite uma mensagem: ");
     fgets(msg, sizeof(msg), stdin);
-    while (msg[contador_caracteres] != '\n') {
+    while (msg[contador_caracteres] != '\n')
+    {
         contador_caracteres++;
     }
 

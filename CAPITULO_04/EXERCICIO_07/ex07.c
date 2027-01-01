@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int numero_do_estado;
     double valor, novo_valor;
 
@@ -13,19 +14,28 @@ int main(void) {
     printf("Insira o valor do estado selecionado: ");
     scanf("%d", &numero_do_estado);
 
-    if (numero_do_estado == 1) {
+    if (numero_do_estado == 1)
+    {
         novo_valor = valor * (1.07);
         printf("\nO imposto em MG é 12%% \n");
-    } else if (numero_do_estado == 2) {
+    }
+    else if (numero_do_estado == 2)
+    {
         novo_valor = valor * (1.12);
         printf("\nO imposto em SP é 12%% \n");
-    } else if (numero_do_estado == 3) {
+    }
+    else if (numero_do_estado == 3)
+    {
         novo_valor = valor * (1.15);
         printf("\nO imposto em RJ é 15%% \n");
-    } else if (numero_do_estado == 4) {
+    }
+    else if (numero_do_estado == 4)
+    {
         novo_valor = valor * (1.08);
         printf("\nO imposto em MS é 8%% \n");
-    } else {
+    }
+    else
+    {
         printf("\nErro.\n");
     }
 

@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     char msg[50];
 
     printf("Insira uma palavra: ");
@@ -10,8 +11,10 @@ int main(void) {
 
     int contagem_vogais = 0;
 
-    for (int i = 0; msg[i] != '\0'; i++) {
-        if (msg[i] == 'a' || msg[i] == 'e' || msg[i] == 'i' || msg[i] == 'o' || msg[i] == 'u') {
+    for (int i = 0; msg[i] != '\0'; i++)
+    {
+        if (msg[i] == 'a' || msg[i] == 'e' || msg[i] == 'i' || msg[i] == 'o' || msg[i] == 'u')
+        {
             contagem_vogais++;
         }
     }
@@ -20,8 +23,10 @@ int main(void) {
     printf("Insira uma caracter para substituir as vogais: ");
     fgets(caracter_subs, sizeof(caracter_subs), stdin);
 
-    for (int i = 0; msg[i] != '\0'; i++) {
-        if (msg[i] == 'a' || msg[i] == 'e' || msg[i] == 'i' || msg[i] == 'o' || msg[i] == 'u') {
+    for (int i = 0; msg[i] != '\0'; i++)
+    {
+        if (msg[i] == 'a' || msg[i] == 'e' || msg[i] == 'i' || msg[i] == 'o' || msg[i] == 'u')
+        {
             msg[i] = caracter_subs[0];
         }
     }

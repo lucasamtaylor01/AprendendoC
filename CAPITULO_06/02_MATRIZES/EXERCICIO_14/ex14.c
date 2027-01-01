@@ -3,13 +3,16 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-int main(void) {
+int main(void)
+{
     int n = 3;
     int matriz[n][n];
 
     // Preenche a matriz
-    for (int i = 0; i < n; i++) {
-        for (int j = 0; j < n; j++) {
+    for (int i = 0; i < n; i++)
+    {
+        for (int j = 0; j < n; j++)
+        {
             int valor;
             printf("Insira o valor da posição (%d, %d): ", i, j);
             scanf("%d", &valor);
@@ -21,11 +24,16 @@ int main(void) {
     int soma_diagonais = 0;
     int soma_fora_diagonais = 0;
 
-    for (int i = 0; i < n; i++) {
-        for (int j = 0; j < n; j++) {
-            if (i != j && (i + j) != (n - 1)) {
+    for (int i = 0; i < n; i++)
+    {
+        for (int j = 0; j < n; j++)
+        {
+            if (i != j && (i + j) != (n - 1))
+            {
                 soma_fora_diagonais = soma_fora_diagonais + matriz[i][j];
-            } else {
+            }
+            else
+            {
                 soma_diagonais = soma_diagonais + matriz[i][j];
             }
         }

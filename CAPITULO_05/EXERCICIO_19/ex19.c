@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int contador, n;
     double numerador, denominador, soma;
 
@@ -13,10 +14,12 @@ int main(void) {
 
     printf("Insira um número: ");
     scanf("%d", &n);
-    if (n <= 0) {
+    if (n <= 0)
+    {
         printf("Número inválido.\n");
     }
-    while (contador <= n) {
+    while (contador <= n)
+    {
         soma = numerador / denominador;
 
         // Numerador avança pelos ímpares; denominador, de 1 em 1.

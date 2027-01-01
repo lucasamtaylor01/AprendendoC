@@ -8,7 +8,8 @@
 #define M_PI 3.14159265358979323846
 #endif
 
-int main(void) {
+int main(void)
+{
     float graus, radianos;
     printf("Insira o valor em graus: ");
     scanf("%f", &graus);

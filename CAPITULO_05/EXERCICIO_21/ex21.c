@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int contador, n, numero, maior, contador_maior;
     printf("Insira a quantidade de números para ser analisada: ");
     scanf("%d", &n);
@@ -14,24 +15,30 @@ int main(void) {
     contador = 1;
     contador_maior = 1;
 
-    while (contador < n) {
+    while (contador < n)
+    {
         printf("Insira um número: ");
         scanf("%d", &numero);
-        if (numero == maior) {
+        if (numero == maior)
+        {
             contador_maior++;
         }
 
         // Um novo maior reinicia a contagem.
-        if (numero > maior) {
+        if (numero > maior)
+        {
             contador_maior = 1;
             maior = numero;
         }
 
         contador++;
     }
-    if (contador_maior == 1) {
+    if (contador_maior == 1)
+    {
         printf("O maior número inserido foi: %d. E ele apareceu %d vez.\n", numero, contador_maior);
-    } else {
+    }
+    else
+    {
         printf("O maior número inserido foi: %d. E ele apareceu %d vezes.\n", numero,
                contador_maior);
     }

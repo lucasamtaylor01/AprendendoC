@@ -2,24 +2,30 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     constexpr int tam = 5;
     int matrix[tam][tam];
 
     // Preenchendo a matriz
-    for (int i = 0; i < tam; i++) {
-        for (int j = 0; j < tam; j++) {
+    for (int i = 0; i < tam; i++)
+    {
+        for (int j = 0; j < tam; j++)
+        {
             int valor;
             // Acima da diagonal principal
-            if (i < j) {
+            if (i < j)
+            {
                 valor = 2 * i + 7 * j - 2;
             }
             // Diagonal principal
-            else if (i == j) {
+            else if (i == j)
+            {
                 valor = 3 * (i * i) - 1;
             }
             // Abaixo da diagonal principal
-            else {
+            else
+            {
                 valor = 4 * (i * i * i) + 5 * (j * j) + 1;
             }
             matrix[i][j] = valor;
@@ -27,28 +33,40 @@ int main(void) {
     }
 
     // Apresenta resultado
-    for (int i = 0; i < tam; i++) {
+    for (int i = 0; i < tam; i++)
+    {
         // Abre a matriz
-        if (i == 0) {
+        if (i == 0)
+        {
             printf("[");
         }
-        for (int j = 0; j < tam; j++) {
-            if (j == 0) {
+        for (int j = 0; j < tam; j++)
+        {
+            if (j == 0)
+            {
                 printf("[%d, ", matrix[i][j]);
-            } else if (j == (tam - 1)) {
+            }
+            else if (j == (tam - 1))
+            {
                 // A última linha não leva vírgula
-                if (i == (tam - 1)) {
+                if (i == (tam - 1))
+                {
                     printf("%d]", matrix[i][j]);
-                } else {
+                }
+                else
+                {
                     printf("%d],\n ", matrix[i][j]);
                 }
-            } else {
+            }
+            else
+            {
                 printf("%d, ", matrix[i][j]);
             }
         }
 
         // Fecha a matriz
-        if (i == (tam - 1)) {
+        if (i == (tam - 1))
+        {
             printf("]\n");
         }
     }

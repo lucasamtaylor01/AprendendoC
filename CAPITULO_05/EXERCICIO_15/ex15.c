@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int numero;
     int menor, maior;
     printf("Insira um número: ");
@@ -12,18 +13,24 @@ int main(void) {
     maior = numero;
 
     // Laço infinito encerrado pelo break ao ler um negativo.
-    while (1) {
+    while (1)
+    {
         printf("Insira um número: ");
         scanf("%d", &numero);
 
-        if (numero < 0) {
+        if (numero < 0)
+        {
             printf("Finalizando o loop\n");
             break;
-        } else {
-            if (numero < menor) {
+        }
+        else
+        {
+            if (numero < menor)
+            {
                 menor = numero;
             }
-            if (numero > maior) {
+            if (numero > maior)
+            {
                 maior = numero;
             }
         }

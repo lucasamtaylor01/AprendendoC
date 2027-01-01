@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     // Criação de string procurada
     char palavra[100];
     int tam_palavra = 0;
@@ -11,16 +12,20 @@ int main(void) {
     fgets(palavra, sizeof(palavra), stdin);
 
     // Reduzir o tamanho apenas para o necessário
-    for (int i = 0; palavra[i]; i++) {
-        if (palavra[i] != '\n') {
+    for (int i = 0; palavra[i]; i++)
+    {
+        if (palavra[i] != '\n')
+        {
             tam_palavra++;
         }
     }
 
     // Escrever com tamanho reduzido
     char palavra_red[tam_palavra + 1];
-    for (int i = 0; i < tam_palavra; i++) {
-        if (palavra[i] != '\n') {
+    for (int i = 0; i < tam_palavra; i++)
+    {
+        if (palavra[i] != '\n')
+        {
             palavra_red[i] = palavra[i];
         }
     }
@@ -38,16 +43,20 @@ int main(void) {
     fgets(frase, sizeof(frase), stdin);
 
     // Reduzir o tamanho apenas para o necessário
-    for (int i = 0; frase[i]; i++) {
-        if (frase[i] != '\n') {
+    for (int i = 0; frase[i]; i++)
+    {
+        if (frase[i] != '\n')
+        {
             tam_frase++;
         }
     }
 
     // Escrever com tamanho reduzido
     char frase_red[tam_frase + 1];
-    for (int i = 0; i < tam_frase; i++) {
-        if (frase[i] != '\n') {
+    for (int i = 0; i < tam_frase; i++)
+    {
+        if (frase[i] != '\n')
+        {
             frase_red[i] = frase[i];
         }
     }
@@ -60,24 +69,33 @@ int main(void) {
     bool match = false;
     int contador_match = 0;
 
-    for (int i = 0; i < tam_frase; i++) {
-        for (int j = 0; j < tam_palavra; j++) {
-            if (palavra_red[j] != frase_red[i]) {
+    for (int i = 0; i < tam_frase; i++)
+    {
+        for (int j = 0; j < tam_palavra; j++)
+        {
+            if (palavra_red[j] != frase_red[i])
+            {
                 contador_match = 0;
                 break;
-            } else {
+            }
+            else
+            {
                 contador_match++;
                 i++;
-                if (contador_match == tam_palavra) {
+                if (contador_match == tam_palavra)
+                {
                     match = true;
                 }
             }
         }
     }
 
-    if (match) {
+    if (match)
+    {
         printf("A palavra está contida na frase.\n");
-    } else {
+    }
+    else
+    {
         printf("A palavra NÃO está contida na frase\n.");
     }
     return 0;

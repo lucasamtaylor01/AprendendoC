@@ -3,7 +3,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     unsigned char numero, dobro, metade;
     printf("Insira o número inteiro: ");
     scanf("%hhu", &numero);

@@ -2,11 +2,13 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int vec[10], i;
     int maior, menor;
 
-    for (i = 0; i < 10; i++) {
+    for (i = 0; i < 10; i++)
+    {
         printf("Insira o valor para vec[%d]: ", i);
         scanf("%d", &vec[i]);
     }
@@ -16,11 +18,14 @@ int main(void) {
     menor = vec[0];
 
     printf("\nOs valores pares inseridos são: \n");
-    for (i = 1; i < 10; i++) {
-        if (vec[i] < menor) {
+    for (i = 1; i < 10; i++)
+    {
+        if (vec[i] < menor)
+        {
             menor = vec[i];
         }
-        if (vec[i] > maior) {
+        if (vec[i] > maior)
+        {
             maior = vec[i];
         }
     }

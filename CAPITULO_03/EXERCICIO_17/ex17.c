@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     unsigned char numero, complemento;
     printf("Insira o número inteiro: ");
     scanf("%hhu", &numero);

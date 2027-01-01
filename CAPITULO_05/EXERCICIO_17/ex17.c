@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int i, contador, contador_linhas, linhas;
 
     printf("Insira o número de linhas ");
@@ -12,13 +13,17 @@ int main(void) {
     contador_linhas = 1;
     i = 1;
 
-    while (contador_linhas < linhas) {
+    while (contador_linhas < linhas)
+    {
         // Quebra a linha quando ela atinge a quantidade de números esperada.
-        if (contador == contador_linhas) {
+        if (contador == contador_linhas)
+        {
             printf("%d\n", i);
             contador = 1;
             contador_linhas++;
-        } else {
+        }
+        else
+        {
             printf("%d ", i);
             contador++;
         }

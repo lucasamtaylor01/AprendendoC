@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     float total, primeiro_ganhador, segundo_ganhador, terceiro_ganhador;
 
     total = 780000.00;

@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int numero, numero_invertido, centena, dezena, unidade;
 
     printf("Insira um número de três dígitos: ");

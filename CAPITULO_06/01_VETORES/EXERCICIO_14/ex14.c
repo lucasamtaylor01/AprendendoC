@@ -3,7 +3,8 @@
 #include <stdio.h>
 #include <math.h>
 
-int main(void) {
+int main(void)
+{
     int qtd_numeros;
     double soma = 0.0;
     double media;
@@ -18,7 +19,8 @@ int main(void) {
     double desvios_quadrados[qtd_numeros];
 
     // Preenchendo o vetor
-    for (int i = 0; i < qtd_numeros; i++) {
+    for (int i = 0; i < qtd_numeros; i++)
+    {
         int valor;
 
         printf("Insira o número da posição %d: ", i);
@@ -28,19 +30,22 @@ int main(void) {
     }
 
     // Calculando a média
-    for (int i = 0; i < qtd_numeros; i++) {
+    for (int i = 0; i < qtd_numeros; i++)
+    {
         soma = soma + vetor[i];
     }
 
     media = soma / qtd_numeros;
 
     // Calculando o desvio-padrão
-    for (int i = 0; i < qtd_numeros; i++) {
+    for (int i = 0; i < qtd_numeros; i++)
+    {
         double desvio = vetor[i] - media;
         desvios_quadrados[i] = desvio * desvio;
     }
 
-    for (int i = 0; i < qtd_numeros; i++) {
+    for (int i = 0; i < qtd_numeros; i++)
+    {
         soma_desvios = soma_desvios + desvios_quadrados[i];
     }
 

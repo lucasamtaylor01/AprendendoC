@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     double x, y, z;
     int opcao;
     double geometrica, ponderada, harmonica, aritmetica;
@@ -26,15 +27,24 @@ int main(void) {
     harmonica = 1 / ((1 / x) + (1 / y) + (1 / z));
     aritmetica = (x + y + z) / 3;
 
-    if (opcao == 1) {
+    if (opcao == 1)
+    {
         printf("A média geométrica é %.2lf\n", geometrica);
-    } else if (opcao == 2) {
+    }
+    else if (opcao == 2)
+    {
         printf("A média ponderada é %.2lf\n", ponderada);
-    } else if (opcao == 3) {
+    }
+    else if (opcao == 3)
+    {
         printf("A média harmônica é %.2lf\n", harmonica);
-    } else if (opcao == 4) {
+    }
+    else if (opcao == 4)
+    {
         printf("A média aritmética é %.2lf\n", aritmetica);
-    } else {
+    }
+    else
+    {
         printf("Opção inválida\n");
     }
 

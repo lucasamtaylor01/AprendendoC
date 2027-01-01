@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int numero;
     int divisor = 1;
     int soma = 0;
@@ -10,13 +11,18 @@ int main(void) {
     scanf("%d", &numero);
 
     printf("A soma dos divisores de %d é ", numero);
-    while (divisor <= numero) {
+    while (divisor <= numero)
+    {
         // O último divisor é o próprio número; ele fecha a expressão com '='.
-        if (numero == divisor) {
+        if (numero == divisor)
+        {
             soma = soma + divisor;
             printf("%d=", divisor);
-        } else {
-            if (numero % divisor == 0) {
+        }
+        else
+        {
+            if (numero % divisor == 0)
+            {
                 printf("%d+", divisor);
                 soma = soma + divisor;
             }

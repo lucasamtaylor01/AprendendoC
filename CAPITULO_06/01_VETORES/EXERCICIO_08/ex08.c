@@ -2,22 +2,28 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int vec[10], i;
     int contador, soma;
 
     contador = 0;
     soma = 0;
 
-    for (i = 0; i < 10; i++) {
+    for (i = 0; i < 10; i++)
+    {
         printf("Insira o valor para vec[%d]: ", i);
         scanf("%d", &vec[i]);
     }
 
-    for (i = 1; i < 10; i++) {
-        if (vec[i] >= 0) {
+    for (i = 1; i < 10; i++)
+    {
+        if (vec[i] >= 0)
+        {
             soma = soma + vec[i];
-        } else {
+        }
+        else
+        {
             contador++;
         }
     }

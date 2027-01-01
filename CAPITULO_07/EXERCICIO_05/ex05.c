@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     char msg[50];
     int contador_de_caracteres = 0;
 
@@ -10,20 +11,25 @@ int main(void) {
     fgets(msg, sizeof(msg), stdin);
 
     // Reduzir o tamanho apenas para o necessário
-    for (int i = 0;; i++) {
-        if (msg[i] != '\n') {
+    for (int i = 0;; i++)
+    {
+        if (msg[i] != '\n')
+        {
             contador_de_caracteres++;
         }
 
-        if (msg[i] == '\0') {
+        if (msg[i] == '\0')
+        {
             break;
         }
     }
 
     // Escrever com tamanho reduzido
     char msg_reduzida[contador_de_caracteres];
-    for (int i = 0; i < contador_de_caracteres; i++) {
-        if (msg[i] != '\n') {
+    for (int i = 0; i < contador_de_caracteres; i++)
+    {
+        if (msg[i] != '\n')
+        {
             msg_reduzida[i] = msg[i];
         }
     }
@@ -31,7 +37,8 @@ int main(void) {
     char msg_reversa[contador_de_caracteres];
     int pos = 0;
 
-    for (int i = (contador_de_caracteres - 2); i >= 0; i--) {
+    for (int i = (contador_de_caracteres - 2); i >= 0; i--)
+    {
         msg_reversa[pos] = msg_reduzida[i];
         pos++;
     }
@@ -39,7 +46,8 @@ int main(void) {
     msg_reversa[contador_de_caracteres - 1] = '\0';
 
     // Salvar a mensagem na variável original
-    for (int i = 0; i < contador_de_caracteres; i++) {
+    for (int i = 0; i < contador_de_caracteres; i++)
+    {
         msg[i] = msg_reversa[i];
     }
 

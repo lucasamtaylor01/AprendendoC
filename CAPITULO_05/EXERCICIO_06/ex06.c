@@ -2,9 +2,11 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int j;
-    for (j = 10; j >= 0; j--) {
+    for (j = 10; j >= 0; j--)
+    {
         printf("%d\n", j);
     }
     printf("FIM\n");

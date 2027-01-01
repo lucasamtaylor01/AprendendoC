@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     double salario, prestacao;
 
     printf("Insira o valor do salário: ");
@@ -12,9 +13,12 @@ int main(void) {
     scanf("%lf", &prestacao);
 
     // Nega o empréstimo se a prestação passar de 120% do salário.
-    if ((salario * 1.2) < prestacao) {
+    if ((salario * 1.2) < prestacao)
+    {
         printf("Empréstimo não concedido.\n");
-    } else {
+    }
+    else
+    {
         printf("Empréstimo concedido.\n");
     }
 

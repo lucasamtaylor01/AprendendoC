@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int opcao;
     double primeiro_numero, segundo_numero;
 
@@ -17,23 +18,35 @@ int main(void) {
     printf("Selecione o segundo número: ");
     scanf("%lf", &segundo_numero);
 
-    if (opcao == 1) {
+    if (opcao == 1)
+    {
         double soma = primeiro_numero + segundo_numero;
         printf("%lf + %lf = %lf\n", primeiro_numero, segundo_numero, soma);
-    } else if (opcao == 2) {
+    }
+    else if (opcao == 2)
+    {
         double subtracao = primeiro_numero - segundo_numero;
         printf("%lf - %lf = %lf\n", primeiro_numero, segundo_numero, subtracao);
-    } else if (opcao == 3) {
+    }
+    else if (opcao == 3)
+    {
         double multiplicacao = primeiro_numero * segundo_numero;
         printf("%lf * %lf = %lf\n", primeiro_numero, segundo_numero, multiplicacao);
-    } else if (opcao == 4) {
-        if (segundo_numero == 0) {
+    }
+    else if (opcao == 4)
+    {
+        if (segundo_numero == 0)
+        {
             printf("Não existe divisão por zero.\n");
-        } else {
+        }
+        else
+        {
             double divisao = primeiro_numero / segundo_numero;
             printf("%lf / %lf = %lf\n", primeiro_numero, segundo_numero, divisao);
         }
-    } else {
+    }
+    else
+    {
         printf("Opção inválida.\n");
     }
 

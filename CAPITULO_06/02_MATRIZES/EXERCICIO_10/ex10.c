@@ -2,14 +2,17 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int n_alunos = 5;
     int n_provas = 3;
     double notas_da_turma[n_provas][n_alunos];
 
     // Preenchimento de notas
-    for (int i = 0; i < n_provas; i++) {
-        for (int j = 0; j < n_alunos; j++) {
+    for (int i = 0; i < n_provas; i++)
+    {
+        for (int j = 0; j < n_alunos; j++)
+        {
             double nota;
             printf("Insira a nota da prova %d do aluno %d: ", i + 1, j + 1);
             scanf("%lf", &nota);
@@ -19,16 +22,20 @@ int main(void) {
 
     // Encontra o mínimo e quantas vezes se repetiu
     printf("\n====== RELATÓRIO ======\n");
-    for (int i = 0; i < n_provas; i++) {
+    for (int i = 0; i < n_provas; i++)
+    {
         double nota_minima = notas_da_turma[i][0];
         int contador_de_minima = 0;
-        for (int j = 0; j < n_alunos; j++) {
-            if (notas_da_turma[i][j] < nota_minima) {
+        for (int j = 0; j < n_alunos; j++)
+        {
+            if (notas_da_turma[i][j] < nota_minima)
+            {
                 nota_minima = notas_da_turma[i][j];
                 contador_de_minima = 0;
             }
 
-            if (notas_da_turma[i][j] == nota_minima) {
+            if (notas_da_turma[i][j] == nota_minima)
+            {
                 contador_de_minima++;
             }
         }

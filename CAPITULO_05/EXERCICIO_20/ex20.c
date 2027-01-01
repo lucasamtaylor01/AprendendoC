@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int n, fatorial, i;
     double e;
 
@@ -13,7 +14,8 @@ int main(void) {
     e = 1.0;
     fatorial = 1;
 
-    while (i <= n) {
+    while (i <= n)
+    {
         // Atualiza o fatorial aproveitando o valor anterior.
         fatorial = fatorial * i;
         e = e + (1.0 / fatorial);

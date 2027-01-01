@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int x, y, z, soma;
 
     printf("Insira o primeiro inteiro: ");

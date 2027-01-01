@@ -8,7 +8,8 @@
 #endif
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     double raio, raio2, altura, volume;
 
     printf("VOLUME DO CILINDRO\n");

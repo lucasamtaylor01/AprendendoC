@@ -2,20 +2,25 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int contador = 0;
     int numero;
     int soma = 0;
     float media;
 
-    while (contador < 10) {
+    while (contador < 10)
+    {
         printf("Insira um número: ");
         scanf("%d", &numero);
 
         // Negativos são rejeitados e não contam na leitura.
-        if (numero < 0) {
+        if (numero < 0)
+        {
             printf("Insira somente números positivos\n");
-        } else {
+        }
+        else
+        {
             soma = soma + numero;
             contador++;
         }

@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int A[6] = {1, 0, 5, -2, -5, 7};
     int soma = A[0] + A[1] + A[5];
     int i;
@@ -10,7 +11,8 @@ int main(void) {
     printf("A[0] + A[1] + A[5] = %d + %d + %d = %d\n\n", A[0], A[1], A[5], soma);
 
     A[4] = 100;
-    for (i = 0; i < 6; i++) {
+    for (i = 0; i < 6; i++)
+    {
         printf("A[%d] = %d\n", i, A[i]);
     }
 

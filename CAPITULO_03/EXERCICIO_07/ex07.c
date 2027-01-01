@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     float real, dolar;
     printf("Insira o valor em reais (R$): ");
     scanf("%f", &real);

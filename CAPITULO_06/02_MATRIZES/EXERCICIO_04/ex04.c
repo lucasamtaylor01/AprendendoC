@@ -2,14 +2,17 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     constexpr int n = 4;
     int matriz[n][n];
     int contador = 0;
 
     // Preenchendo a matriz
-    for (int i = 0; i < n; i++) {
-        for (int j = 0; j < n; j++) {
+    for (int i = 0; i < n; i++)
+    {
+        for (int j = 0; j < n; j++)
+        {
             int valor;
 
             printf("Insira o elemento (%d, %d): ", i, j);
@@ -20,9 +23,12 @@ int main(void) {
     }
 
     // Contando os valores maiores que 10
-    for (int i = 0; i < n; i++) {
-        for (int j = 0; j < n; j++) {
-            if (matriz[i][j] > 10) {
+    for (int i = 0; i < n; i++)
+    {
+        for (int j = 0; j < n; j++)
+        {
+            if (matriz[i][j] > 10)
+            {
                 contador++;
             }
         }

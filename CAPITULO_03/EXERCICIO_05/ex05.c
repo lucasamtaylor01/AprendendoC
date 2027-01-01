@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int idade;
     int ano, mes, dia;
     // Data de referência fixa (16/12/2025).
@@ -17,7 +18,8 @@ int main(void) {
 
     idade = ano_hoje - ano;
 
-    if (mes_hoje == mes && dia_hoje < dia) {
+    if (mes_hoje == mes && dia_hoje < dia)
+    {
         idade--;
     }
 

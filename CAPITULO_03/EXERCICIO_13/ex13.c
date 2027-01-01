@@ -3,7 +3,8 @@
 #include <math.h>
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     double primeiro_cateto, segundo_cateto, hipotenusa;
 
     printf("Insira o valor do primeiro cateto: ");

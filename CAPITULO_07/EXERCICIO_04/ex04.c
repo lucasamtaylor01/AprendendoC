@@ -3,7 +3,8 @@
 #include <stdio.h>
 #include <string.h>
 
-int main(void) {
+int main(void)
+{
     char msg[50];
     printf("Insira a palavra: ");
     fgets(msg, sizeof(msg), stdin);
@@ -11,7 +12,8 @@ int main(void) {
     int posicao_final = strlen(msg) - 2;
 
     printf("A palavra ao contrário fica: ");
-    for (int i = posicao_final; i >= 0; i--) {
+    for (int i = posicao_final; i >= 0; i--)
+    {
         printf("%c", msg[i]);
     }
 

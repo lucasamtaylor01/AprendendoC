@@ -2,12 +2,14 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int dia_da_semana;
     printf("Insira o número de 1-7: ");
     scanf("%d", &dia_da_semana);
 
-    switch (dia_da_semana) {
+    switch (dia_da_semana)
+    {
         case 1:
             printf("Domingo.\n");
             break;

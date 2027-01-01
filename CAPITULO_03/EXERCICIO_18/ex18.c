@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     unsigned char primeiro_numero, segundo_numero, deslocamento_esquerda, deslocamento_direita;
 
     printf("Insira o primeiro número: ");

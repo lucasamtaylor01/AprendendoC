@@ -2,13 +2,16 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     constexpr int n = 4;
     int matriz[n][n];
 
     // Preenchendo a matriz
-    for (int i = 0; i < n; i++) {
-        for (int j = 0; j < n; j++) {
+    for (int i = 0; i < n; i++)
+    {
+        for (int j = 0; j < n; j++)
+        {
             int valor;
 
             printf("Insira o elemento (%d, %d): ", i, j);
@@ -23,9 +26,12 @@ int main(void) {
     int localizacao_i = 0;
     int localizacao_j = 0;
 
-    for (int i = 0; i < n; i++) {
-        for (int j = 0; j < n; j++) {
-            if (matriz[i][j] > max) {
+    for (int i = 0; i < n; i++)
+    {
+        for (int j = 0; j < n; j++)
+        {
+            if (matriz[i][j] > max)
+            {
                 max = matriz[i][j];
                 localizacao_i = i;
                 localizacao_j = j;

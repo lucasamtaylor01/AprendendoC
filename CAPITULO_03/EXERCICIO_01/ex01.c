@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int x, sucessor, antecessor;
     printf("Insira um número: ");
     scanf("%d", &x);

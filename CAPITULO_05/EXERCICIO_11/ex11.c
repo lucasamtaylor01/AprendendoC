@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int numero;
     int divisor = 1;
 
@@ -10,8 +11,10 @@ int main(void) {
     scanf("%d", &numero);
 
     printf("Os divisores são: ");
-    while (divisor <= numero) {
-        if (numero % divisor == 0) {
+    while (divisor <= numero)
+    {
+        if (numero % divisor == 0)
+        {
             printf("%d ", divisor);
         }
         divisor++;

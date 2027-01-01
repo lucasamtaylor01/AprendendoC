@@ -3,13 +3,15 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     char caracter;
     printf("Insira o caractere: ");
     caracter = getchar();
 
     // Maiúsculas ficam 32 posições antes das minúsculas na tabela ASCII.
-    if (caracter >= 97 || caracter <= 122) {
+    if (caracter >= 97 || caracter <= 122)
+    {
         caracter = caracter - 32;
     }
 

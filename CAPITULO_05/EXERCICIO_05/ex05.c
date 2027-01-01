@@ -2,7 +2,8 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main(void)
+{
     int soma, contador, i;
 
     soma = 0;
@@ -10,8 +11,10 @@ int main(void) {
     i = 0;
 
     // contador guarda quantos pares já foram somados.
-    while (contador < 50) {
-        if (i % 2 == 0) {
+    while (contador < 50)
+    {
+        if (i % 2 == 0)
+        {
             soma += i;
             contador++;
         }

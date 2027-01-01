@@ -8,7 +8,8 @@
 #define M_PI 3.14159265358979323846
 #endif
 
-int main(void) {
+int main(void)
+{
     double raio, raio2, area;
     printf("Insira o valor do raio: ");
     scanf("%lf", &raio);
